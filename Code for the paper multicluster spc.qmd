@@ -52,7 +52,7 @@ editor:
 setwd("C:/Users/xyang1/AAPSPharmSciTech-d-CCSSBU-Shewhart")
 file="C:/Users/xyang1/AAPSPharmSciTech-d-CCSSBU-Shewhart/Equipment_A1.xlsx"
 file1="C:/Users/xyang1/AAPSPharmSciTech-d-CCSSBU-Shewhart/Equipment_B1.xlsx"
-filem="C:/Users/xyang1/AAPSPharmSciTech-d-CCSSBU-Shewhart/Equipment_C261.xlsx"
+
 ```
 
 # d-CCSSBU Methodology
