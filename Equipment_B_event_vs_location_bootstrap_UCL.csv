@@ -1,0 +1,4 @@
+"ResidueType","n_events","n_locations","n_distinct_event_location_sets","B","target_ARL0","alpha","UCL_L_location","UCL_L_event","Delta_UCL_L","Percent_Delta_UCL_L","UCL_S_location","UCL_S_event","Delta_UCL_S","Percent_Delta_UCL_S"
+"DAR",400,5,1,2000000,740,0.00135135135135135,19.426829,19.426829,0,0,6.136133,19.292683,-13.15655,-68.195
+"CAR",91,3,1,2000000,740,0.00135135135135135,24.781765,31.028128,-6.246363,-20.131,14.85936,5.247333,9.612027,183.179
+"Mic",58,3,1,2000000,740,0.00135135135135135,4,4,0,0,4,0,4,NA
